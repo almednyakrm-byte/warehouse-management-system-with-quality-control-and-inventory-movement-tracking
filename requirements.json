@@ -1,0 +1,42 @@
+{
+  "project_name": "نظام إدارة مخازن مع مراقبة جودة المنتجات وتسجيل حركة المخزون",
+  "project_type": "inventory_management",
+  "color_palette": "gray-700 and blue-500",
+  "modules": [
+    "products",
+    "warehouses",
+    "quality_control",
+    "inventory_movement"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "product_list",
+    "warehouse_list",
+    "quality_control_checklist",
+    "inventory_movement_report"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "product_list",
+      "warehouse_list",
+      "quality_control_checklist",
+      "inventory_movement_report"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "product_list",
+      "warehouse_list",
+      "quality_control_checklist",
+      "inventory_movement_report"
+    ]
+  }
+}
